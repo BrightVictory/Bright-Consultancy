@@ -301,7 +301,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 
 <form id="qualifyForm" novalidate>
 <h3>Free tender check</h3>
-<p class="fsub">Fields marked * help us judge fit. This draft form is front end only and does not send yet. Use email, call or WhatsApp to reach us today.</p>
+<p class="fsub">Fields marked * help us judge fit. Send the form and your email app will open with your answers ready to send to us.</p>
 <div class="fgrid">
 <div class="field"><label for="f-name">Your name <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Jane Smith"></div>
 <div class="field"><label for="f-email">Your email <span class="req">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@yourfirm.co.uk"></div>
@@ -334,8 +334,11 @@ footer a:hover{color:#fff;text-decoration:underline}
   }
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    status.textContent='Draft only: this form is not connected yet. Please email brightvictorydesigns@gmail.com or use WhatsApp, and paste your answers.';
+    var subject=encodeURIComponent('Free construction tender check request');
+    var body=encodeURIComponent(answers());
+    status.textContent='Your email app should open now. Press send there and we will reply with your free check.';
     status.className='form-status show ok';
+    window.location.href='mailto:brightvictorydesigns@gmail.com?subject='+subject+'&body='+body;
   });
   copy.addEventListener('click',function(){
     var text=answers();
