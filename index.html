@@ -255,8 +255,10 @@ footer a:hover{color:#fff;text-decoration:underline}
 }
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 
-.route-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-l);padding:1.4rem;box-shadow:var(--shadow)}
-.route-card h3{margin:.4rem 0 .6rem}
+.route-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius-l);padding:1.4rem;box-shadow:var(--shadow)}
+.route-card h3{margin:.4rem 0 .6rem;color:var(--ink)}
+.route-card p:not(.route-meta){color:var(--muted)}
+.step .size{display:inline-grid;place-items:center;width:40px;height:40px;margin-bottom:.7rem;font-weight:800;color:var(--accent-strong)}
 .route-meta{font-weight:700;color:var(--accent-strong)}
 .draft-note{background:var(--warn-soft);color:var(--warn-ink);border-radius:var(--radius-m);padding:.9rem 1rem;font-weight:600}
 .hero-panel{background:var(--navy2);border:1px solid #24406e;border-radius:var(--radius-l);padding:1.5rem}
